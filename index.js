@@ -4,7 +4,7 @@ function createLoginTracker(userInfo) {
 
   const passwordAttempt = (passwordAttempt) => {
 
-    if(attemptCount >=4) {
+    if(attemptCount >=3) {
       return "Account locked due to too many failed login attempts"
     }
     attemptCount ++;
