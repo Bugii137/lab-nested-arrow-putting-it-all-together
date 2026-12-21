@@ -21,15 +21,9 @@ function createLoginTracker(userInfo) {
 
 }
 
-//////////////////
+
 module.exports = {
   ...(typeof createLoginTracker !== 'undefined' && { createLoginTracker })
 };
-
-
-const tracker = createLoginTracker({
-  username: "user1",
-  password: "password123"
-});
 
 
